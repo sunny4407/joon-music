@@ -571,7 +571,8 @@ I Was Made For Lovin' You|KISS|ZhIsAZO5gl0|PF
 남진 메들리 · 1시간|남진|nZ9giXvI-pg|KF
 남진 메들리 (고른 곡 2)|남진|F3qHq96nnR4|KF
 명곡부활단 베스트 명곡 메들리|명곡부활단|PLLfrtkOvqh3lTvmraBdsTBB7IWOvZD3YD|KF
-기댈 곳 (불후의 명곡)|김필|iAEM8KGTl_E|KS`;
+기댈 곳 (불후의 명곡)|김필|iAEM8KGTl_E|KS
+7080 노래모음 · 1시간 12분|여러 가수|gykFrK1p3Lo|KF`;
 const MOODS = [
   {id:'KF', genre:'가요', name:'가요 · 빠른 노래', short:'빠른 노래', hint:'테스형! · 땡벌'},
   {id:'KS', genre:'가요', name:'가요 · 느린 노래', short:'느린 노래', hint:'그 집 앞 · 허공'},
@@ -826,7 +827,7 @@ $('#shareBtn').addEventListener('click', async ()=>{
 });
 
 /* 새 버전 자동 반영: 앱으로 돌아올 때 GitHub에 새 버전이 있으면 노래를 듣고 있지 않을 때 다시 불러와요 */
-const APP_VERSION='20261231123903';
+const APP_VERSION='20261231130236';
 async function checkUpdate(){
   try{
     const r=await fetch('index.html?check='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
