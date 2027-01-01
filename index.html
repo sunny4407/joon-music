@@ -585,7 +585,10 @@ J에게|이선희|Hvl-rRP21BY|KF
 컨트리 로드 (Take Me Home, Country Roads)|존 덴버|1vrEljMfXYo|PF
 다이애나 (Diana)|폴 앵카|kGF5NlfFWjA|PF
 오 캐롤 (Oh! Carol)|닐 세다카|PekwWBHDKik|PF
-더 영 원스 (The Young Ones)|클리프 리처드|4pa1YimLcmA|PF`;
+더 영 원스 (The Young Ones)|클리프 리처드|4pa1YimLcmA|PF
+캔트 헬프 폴링 인 러브 (Can't Help Falling in Love)|엘비스 프레슬리|DJ8z7V8iGaE|PS
+올웨이즈 온 마이 마인드 (Always On My Mind)|엘비스 프레슬리|Yf2KtxEtsEM|PS
+러브 미 텐더 (Love Me Tender)|엘비스 프레슬리|NAMpsFBluaI|PS`;
 const MOODS = [
   {id:'KF', genre:'가요', name:'가요 · 빠른 노래', short:'빠른 노래', hint:'테스형! · 땡벌'},
   {id:'KS', genre:'가요', name:'가요 · 느린 노래', short:'느린 노래', hint:'그 집 앞 · 허공'},
@@ -874,7 +877,7 @@ $('#shareBtn').addEventListener('click', async ()=>{
 });
 
 /* 새 버전 자동 반영: 앱으로 돌아올 때 GitHub에 새 버전이 있으면 노래를 듣고 있지 않을 때 다시 불러와요 */
-const APP_VERSION='20270102023151';
+const APP_VERSION='20270102023634';
 async function checkUpdate(){
   try{
     const r=await fetch('index.html?check='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
