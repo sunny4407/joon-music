@@ -588,7 +588,14 @@ J에게|이선희|Hvl-rRP21BY|KF
 더 영 원스 (The Young Ones)|클리프 리처드|4pa1YimLcmA|PF
 캔트 헬프 폴링 인 러브 (Can't Help Falling in Love)|엘비스 프레슬리|DJ8z7V8iGaE|PS
 올웨이즈 온 마이 마인드 (Always On My Mind)|엘비스 프레슬리|Yf2KtxEtsEM|PS
-러브 미 텐더 (Love Me Tender)|엘비스 프레슬리|NAMpsFBluaI|PS`;
+러브 미 텐더 (Love Me Tender)|엘비스 프레슬리|NAMpsFBluaI|PS
+버닝 러브 (Burning Love)|엘비스 프레슬리|zf2VYAtqRe0|PF
+프라우드 메리 (Proud Mary)|엘비스 프레슬리|u1CqM-iWiFM|PF
+폴크 샐러드 애니 (Polk Salad Annie)|엘비스 프레슬리|FuvVHJYKfdE|PF
+시 시 라이더 (See See Rider)|엘비스 프레슬리|Jzc0MhZXXzg|PF
+서스피셔스 마인즈 (Suspicious Minds)|엘비스 프레슬리|MT3P7p-WNSY|PF
+프라미스드 랜드 (Promised Land)|엘비스 프레슬리|eQoAoxji9X4|PF
+트러블 (T-R-O-U-B-L-E)|엘비스 프레슬리|OVjGTGxvWKk|PF`;
 const MOODS = [
   {id:'KF', genre:'가요', name:'가요 · 빠른 노래', short:'빠른 노래', hint:'테스형! · 땡벌'},
   {id:'KS', genre:'가요', name:'가요 · 느린 노래', short:'느린 노래', hint:'그 집 앞 · 허공'},
@@ -877,7 +884,7 @@ $('#shareBtn').addEventListener('click', async ()=>{
 });
 
 /* 새 버전 자동 반영: 앱으로 돌아올 때 GitHub에 새 버전이 있으면 노래를 듣고 있지 않을 때 다시 불러와요 */
-const APP_VERSION='20270102023634';
+const APP_VERSION='20270102024150';
 async function checkUpdate(){
   try{
     const r=await fetch('index.html?check='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
