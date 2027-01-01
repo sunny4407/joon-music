@@ -598,15 +598,44 @@ const GIFTS = [
   sunoSong('푸른 솔방울','gift2.mp3','47897481-9e22-47c6-a8df-b095fc71e1ea'),
   sunoSong('솔향기 되어','gift3.mp3','b298f5fa-1072-4f03-b826-58f38032c1a8','경쾌한 리믹스')
 ];
-/* 유튜브 재생목록(연속재생) */
+/* 미스터팡 앨범: 유튜브가 아닌 앱에서도 재생이 허용된 영상만 한 곡씩 담아요.
+   (채널에서 외부 재생을 막은 곡이 재생목록에 섞여 있으면 거기서 멈추기 때문) */
+const PANG_ALBUM = `내가|j2cfwlR12dY
+바다새 (박규리와 함께)|9zVqd0xMgws
+불놀이야|yKsMyWzP_6c
+세상 모르고 살았노라|Q6p5b0CTqaw
+바다에 누워|Np6SuEbaDLw
+집시 여인|nDLhBBc9xIM
+너|O4B5pe-cSOM
+젊은 그대|1z70YIUNPZA
+풀잎 사랑|2oe_hGkXhYE
+달빛 창가에서|hJx0Ixy8vv0
+철없던 사랑|j2r0Uq0xI8M
+그건 너|g9-qNTmsAe4
+연|kKLtPTx0auk
+나는 못난이|ILbl7fqX3aU
+그대로 그렇게|JzCdw_QglLo
+가버린 친구에게 바침|74S3XDKdZCU
+어쩌다 마주친 그대|qLcppBWDqIc
+해변으로 가요|r9TWWq__k-g
+꿈의 대화|mj8MVTjrwgQ
+고래사냥|BPZQdiS-868
+나 어떡해|e-rNM2RYJbQ
+여행을 떠나요|tFlthpUcjio
+줄리아|DNAVXzL1m80
+토요일은 밤이 좋아|v7o9ys5ZQN8
+이제는|ct4wGwiYF50`.split('\n').map(l=>{const [title,id]=l.split('|'); return {title, artist:'미스터팡', artistLabel:'미스터팡', id};});
+/* 이어 듣기: 유튜브 재생목록(pl) 또는 곡을 직접 담은 앨범(tracks) */
 const PLAYLISTS = [
   {title:'신나는 노래', artist:'연속재생 · 19곡', artistLabel:'연속재생 · 19곡', id:'PLLfrtkOvqh3lZb9fQWcqvZtv_6zSfZg85', pl:true},
-  {title:'미스터팡 7080 신나는 고고장', artist:'연속재생 · 46곡', artistLabel:'연속재생 · 46곡', id:'PLyQFr8Amw2gJw3enUGW-vVC5_9Yy3mleF', first:'DNAVXzL1m80', pl:true}
+  {title:'미스터팡 7080 신나는 고고장', artist:`연속재생 · ${PANG_ALBUM.length}곡`, artistLabel:`연속재생 · ${PANG_ALBUM.length}곡`, id:'album-pang7080', pl:true, tracks:PANG_ALBUM}
 ];
 /* 직접 만든 노래 가사 (MP3 파일 안의 가사) */
 const LYRICS = {"gift1.mp3": "솔 솔 솔향기\n\n야트막한 산자락\n크고 작은 소나무 있었네\n하늘 향한 휘어지기도\n곧기도 한 가지들\n\n솔잎 향기 가득\n솔잎처럼\n초록 솔향기 가득한 솔잎\n바람이 스치면\n먼 데까지 번졌지\n\n봄을 이어\n가을도 푸르다가\n누렇게 변한 겨울도\n그 자리에 있었지\n\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n추억 속에 퍼지는 듯 하구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n솔 솔 솔향기\n(솔 솔 솔향기)\n\n비 갠 뒤의 흙냄새\n젖은 잎사귀 사이로\n아주 오래 묵은 기억이\n조용히 올라왔네\n손끝에 닿던 결\n송진 묻은 어린 날\n눈 감아도 또렷한\n그 산자락의 얼굴\n\n봄을 이어\n가을도 푸르다가\n누렇게 변한 겨울도\n그 자리에 있었지\n\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n추억 속에 퍼지는 듯 하구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n솔 솔 솔향기\n(솔 솔 솔향기)\n\n잠시 멀어져도\n사라지진 않네\n작은 가지 하나도\n내 마음에 남았네\n산바람 불어오면\n다시 피어나는\n그 푸른 숨결 하나\n내 안에 있구나\n\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n추억 속에 퍼지는 듯 하구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n(솔 솔 솔향기)\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n오래도록 남아 주는구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n솔 솔 솔향기\n(솔 솔 솔향기)", "gift2.mp3": "나는 추운 겨울에도\n변하지 않아\n추위를 견디지\n\n춘삼월 봄이 오면\n푸른 솔잎 새싹이 돋아나고\n싱그런 향기를 뿜어내지\n싱그런 향기를 뿜어내지\n\n더운 여름에는\n가을을 맞이할 푸른 솔방울\n씨앗을 만들고\n\n향기로운 송진의 끈적임은\n나무의 가족을 보호하고\n\n나는 산천기맥山川氣脈의 주인\n기품과 그윽한 향기로\n위엄과 예의를 다해\n기쁨을 주려하지\n\n기쁨을 주려하지\n\n기쁨을 주려하지", "gift3.mp3": "야트막한 산자락\n크고 작은 소나무 있었네\n하늘 향한 휘어지기도\n곧기도 한 가지들\n곧기도 한 가지들\n뾰족뾰족한 솔잎\n초록 솔향기 가득한 솔잎\n바람이 스치면\n먼 데까지 번졌지\n\n봄을 이어\n가을도 푸르다가\n누렇게 변한 겨울도\n그 자리에 있었지\n\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n추억 속에 퍼지는 듯 하구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n(솔 솔 솔향기)\n\n비 갠 뒤의 흙냄새\n젖은 잎사귀 사이로\n아주 오래 묵은 기억이\n조용히 올라왔네\n손끝에 닿던 결\n송진 묻은 어린 날\n눈 감아도 또렷한\n그 산자락의 얼굴\n\n봄을 이어\n가을도 푸르다가\n누렇게 변한 겨울도\n그 자리에 있었지\n\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n추억 속에 퍼지는 듯 하구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n솔 솔 솔향기\n(솔 솔 솔향기)\n\n잠시 멀어져도\n사라지진 않네\n작은 가지 하나도\n내 마음에 남았네\n산바람 불어오면\n산바람 불어오면\n다시 피어나는\n그 푸른 숨결 하나\n내 안에 있구나\n\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n추억 속에 퍼지는 듯 하구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n(솔 솔 솔향기)\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n솔잎 향기 가득\n솔잎처럼\n솔향기 되어\n오래도록 남아 주는구나\n솔잎 속에 살아있는 듯\n솔 솔 솔향기\n솔 솔 솔향기\n(솔 솔 솔향기)"};
 /* 전체 곡: 유튜브 곡 + 선물 곡 */
 const ALL = () => SONGS.concat(GIFTS);
+/* 자주 듣는 곡에는 앨범 속 곡도 담을 수 있어요 */
+const favSongs = () => { const a=ALL(); return a.concat(PANG_ALBUM.filter(t=>!a.some(s=>s.id===t.id))).filter(s=>favs.includes(s.id)); };
 const who = s => s.singer || s.artist;
 const byTitle =(a,b)=>a.title.localeCompare(b.title,'ko') || a.artist.localeCompare(b.artist,'ko');
 
@@ -654,7 +683,7 @@ function renderHome(){
   const top = ['최홍준','이선희','조용필','송골매','남진','전영록','최헌','양수경','미스터팡'];
   $('#artistChips').innerHTML = top.map(a=>`<button class="chip" type="button" data-a="${a}">${a}</button>`).join('') + '<button class="chip more" type="button" data-a="*">전체 가수 ›</button>';
   $('#artistChips').querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=> b.dataset.a==='*' ? go('list',{type:'artists'}) : go('list',{type:'artist',key:b.dataset.a})));
-  let fav = ALL().filter(s=>favs.includes(s.id));
+  let fav = favSongs();
   const played = ALL().filter(s=>plays[s.id] && !favs.includes(s.id)).sort((a,b)=>plays[b.id]-plays[a.id]).slice(0, Math.max(0, 5-fav.length));
   let list = fav.concat(played);
   $('#editFavBtn').hidden = !list.length;
@@ -725,6 +754,9 @@ $('#micBtn').addEventListener('click',()=>{
 
 /* 재생 */
 function play(list, k){
+  const pick = list[k];
+  if(pick && pick.tracks){ setAuto(true); list = pick.tracks; k = 0; }               /* 앨범을 누르면 첫 곡부터 이어서 */
+  else if(list.some(s=>s.tracks)){ list = list.flatMap(s=>s.tracks||[s]); k = list.indexOf(pick); }
   queue = list; qPos = k;
   if($('#player').hidden) history.pushState({view:'player'}, '');
   loadCurrent(); show('player');
@@ -748,8 +780,7 @@ function loadCurrent(){
   ytReady=false;
   const origin = encodeURIComponent(location.origin && location.origin!=='null' ? location.origin : '');
   curIsPL = isPL;
-  const plPath = isPL ? (s.first ? `${s.first}?list=${s.id}` : `videoseries?list=${s.id}`) : '';
-  const src = isPL ? `https://www.youtube.com/embed/${plPath}&autoplay=1&playsinline=1&rel=0&modestbranding=1&enablejsapi=1${origin?'&origin='+origin:''}` : `https://www.youtube.com/embed/${s.id}?autoplay=1&playsinline=1&rel=0&modestbranding=1&enablejsapi=1${origin?'&origin='+origin:''}`;
+  const src = isPL ? `https://www.youtube.com/embed/videoseries?list=${s.id}&autoplay=1&playsinline=1&rel=0&modestbranding=1&enablejsapi=1${origin?'&origin='+origin:''}` : `https://www.youtube.com/embed/${s.id}?autoplay=1&playsinline=1&rel=0&modestbranding=1&enablejsapi=1${origin?'&origin='+origin:''}`;
   $('#video').innerHTML = `<iframe id="yt" src="${src}" title="${esc(s.title)}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
   const f=$('#yt'); f.addEventListener('load',()=>{try{f.contentWindow.postMessage(JSON.stringify({event:'listening',id:1}),'*');}catch(e){}});
   updateFav();
@@ -805,8 +836,10 @@ document.addEventListener('visibilitychange',()=>{
   if(document.hidden){ [300,1000,2500].forEach(t=>setTimeout(()=>{ if(document.hidden && !userPaused) ytCmd('playVideo'); },t)); }
   else if(!isPlaying){ ytCmd('playVideo'); }
 });
-$('#prevBtn').addEventListener('click',()=>{ if(qPos>0){qPos--; loadCurrent();} else toast('첫 번째 곡이에요.'); });
-$('#nextBtn').addEventListener('click',()=>{ if(qPos<queue.length-1){qPos++; loadCurrent();} else toast('마지막 곡이에요.'); });
+/* 유튜브 재생목록을 듣는 중이면 그 목록 안에서 앞뒤 곡으로 움직여요 */
+const curPL = () => !!(queue[qPos] && queue[qPos].pl);
+$('#prevBtn').addEventListener('click',()=>{ if(curPL()){ytCmd('previousVideo'); return;} if(qPos>0){qPos--; loadCurrent();} else toast('첫 번째 곡이에요.'); });
+$('#nextBtn').addEventListener('click',()=>{ if(curPL()){ytCmd('nextVideo'); return;} if(qPos<queue.length-1){qPos++; loadCurrent();} else toast('마지막 곡이에요.'); });
 $('#fsBtn').addEventListener('click',()=>{
   const v=$('#video'); const req=v.requestFullscreen||v.webkitRequestFullscreen;
   if(req){Promise.resolve(req.call(v)).then(()=>{try{screen.orientation.lock('landscape').catch(()=>{});}catch(e){}}).catch(()=>toast('휴대폰을 옆으로 눕혀 보세요.'));}
@@ -826,7 +859,7 @@ $('#favBtn').addEventListener('click',()=>{const s=queue[qPos]; if(!s) return;
 $('#editFavBtn').addEventListener('click',()=>{ favEdit=!favEdit; renderHome(); });
 /* 목록 보내기: 휴대폰 공유창으로 가족에게 보내기 */
 $('#shareBtn').addEventListener('click', async ()=>{
-  const list = ALL().filter(s=>favs.includes(s.id) || plays[s.id]);
+  const list = favSongs().concat(ALL().filter(s=>plays[s.id] && !favs.includes(s.id)));
   if(!list.length){toast('아직 담은 곡이 없어요.'); return;}
   const text = '최홍준님의 애창곡\n' + list.map((s,k)=>`${k+1}. ${s.title} - ${s.artist}`).join('\n');
   try{ if(navigator.share){await navigator.share({title:'최홍준님의 애창곡', text}); return;} }catch(e){ if(e && e.name==='AbortError') return; }
@@ -834,7 +867,7 @@ $('#shareBtn').addEventListener('click', async ()=>{
 });
 
 /* 새 버전 자동 반영: 앱으로 돌아올 때 GitHub에 새 버전이 있으면 노래를 듣고 있지 않을 때 다시 불러와요 */
-const APP_VERSION='20270102004723';
+const APP_VERSION='20270102005256';
 async function checkUpdate(){
   try{
     const r=await fetch('index.html?check='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
