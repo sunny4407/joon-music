@@ -580,7 +580,7 @@ J에게|이선희|Hvl-rRP21BY|KF
 나 항상 그대를|이선희|8EveIPYa-hk|KS
 낙엽따라 가버린 사랑|차중락|12uPPJzjhLQ|KS
 가슴 아프게 (장윤정과 함께)|남진|PmTASIKfOcU|KS
-`;
+프라우드 메리 (Proud Mary)|CCR|5hid10EgMXE|PF`;
 const MOODS = [
   {id:'KF', genre:'가요', name:'가요 · 빠른 노래', short:'빠른 노래', hint:'테스형! · 땡벌'},
   {id:'KS', genre:'가요', name:'가요 · 느린 노래', short:'느린 노래', hint:'그 집 앞 · 허공'},
@@ -869,7 +869,7 @@ $('#shareBtn').addEventListener('click', async ()=>{
 });
 
 /* 새 버전 자동 반영: 앱으로 돌아올 때 GitHub에 새 버전이 있으면 노래를 듣고 있지 않을 때 다시 불러와요 */
-const APP_VERSION='20270102020329';
+const APP_VERSION='20270102021543';
 async function checkUpdate(){
   try{
     const r=await fetch('index.html?check='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
